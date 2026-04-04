@@ -46,7 +46,6 @@
 [![Repo](https://img.shields.io/badge/GitHub-Bookmark_App-181717?style=flat-square&logo=github)](https://github.com/sanjaystar/Bookmark-App)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 - 🔐 Google OAuth authentication & session management
 - ⚡ Real-time bookmark updates across devices
